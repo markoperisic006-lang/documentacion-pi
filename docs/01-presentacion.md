@@ -5,3 +5,4 @@
 ## Descripción del proyecto
 
 ## Alcance
+Esta documentación ha sido publicada mediante GitHub Pages.
